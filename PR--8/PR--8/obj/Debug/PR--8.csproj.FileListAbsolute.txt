@@ -1,0 +1,8 @@
+C:\Users\shchu\source\repos\PR--8\PR--8\bin\Debug\PR--8.exe.config
+C:\Users\shchu\source\repos\PR--8\PR--8\bin\Debug\PR--8.exe
+C:\Users\shchu\source\repos\PR--8\PR--8\bin\Debug\PR--8.pdb
+C:\Users\shchu\source\repos\PR--8\PR--8\obj\Debug\PR--8.csproj.AssemblyReference.cache
+C:\Users\shchu\source\repos\PR--8\PR--8\obj\Debug\PR--8.csproj.CoreCompileInputs.cache
+C:\Users\shchu\source\repos\PR--8\PR--8\obj\Debug\PR--8.exe
+C:\Users\shchu\source\repos\PR--8\PR--8\obj\Debug\PR--8.pdb
+C:\Users\shchu\source\repos\PR--8\PR--8\obj\Debug\PR--8.exe.config
